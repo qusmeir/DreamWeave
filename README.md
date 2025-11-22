@@ -1,12 +1,12 @@
-[![openage](/assets/logo/banner.svg)](http://openage.dev)
+[![CheetahExchange](/assets/logo/banner.svg)](http://CheetahExchange.dev)
 =========================================================
 
-**openage**: a volunteer project to create a free engine clone of the *Genie Engine* used by *Age of Empires*, *Age of Empires II (HD)* and *Star Wars: Galactic Battlegrounds*, comparable to projects like [OpenMW](https://openmw.org/), [OpenRA](http://openra.net/),  [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE/), [OpenTTD](https://openttd.org/) and [OpenRCT2](https://openrct2.org/).
+**CheetahExchange**: a volunteer project to create a free engine clone of the *Genie Engine* used by *Age of Empires*, *Age of Empires II (HD)* and *Star Wars: Galactic Battlegrounds*, comparable to projects like [OpenMW](https://openmw.org/), [OpenRA](http://openra.net/),  [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE/), [OpenTTD](https://openttd.org/) and [OpenRCT2](https://openrct2.org/).
 
-openage uses the original game assets (such as sounds and graphics), but (for obvious reasons) doesn't ship them.
+CheetahExchange uses the original game assets (such as sounds and graphics), but (for obvious reasons) doesn't ship them.
 To play, you require *[any of the original games (AoE1, AoE2)](/doc/media_convert.md)* or their *Definitive Edition* releases.
 
-[![github stars](https://img.shields.io/github/stars/SFTtech/openage.svg)](https://github.com/SFTtech/openage/stargazers)
+[![github stars](https://img.shields.io/github/stars/SFTtech/CheetahExchange.svg)](https://github.com/SFTtech/CheetahExchange/stargazers)
 [![#sfttech on matrix.org](/assets/doc/matrixroom.svg)](https://matrix.to/#/#sfttech:matrix.org)
 [![GPL licensed](/assets/doc/license.svg)](/legal/GPLv3)
 
@@ -15,16 +15,16 @@ Contact
 -------
 | Contact          | Where?                                                                                             |
 | ---------------- | -------------------------------------------------------------------------------------------------- |
-| Issue Tracker    | [GitHub SFTtech/openage]                                                                           |
-| Development Blog | [blog.openage.dev]                                                                                 |
-| Subreddit        | [![reddit](/assets/doc/reddit.svg) /r/openage](https://www.reddit.com/r/openage/)                  |
+| Issue Tracker    | [GitHub SFTtech/CheetahExchange]                                                                           |
+| Development Blog | [blog.CheetahExchange.dev]                                                                                 |
+| Subreddit        | [![reddit](/assets/doc/reddit.svg) /r/CheetahExchange](https://www.reddit.com/r/CheetahExchange/)                  |
 | Discussions      | [GitHub Discussions]                                                                               |
 | Matrix Chat      | [![matrix](/assets/doc/matrix.svg) `#sfttech:matrix.org`](https://matrix.to/#/#sfttech:matrix.org) |
 | Money Sink       | [![money sink](/assets/doc/liberapay.svg)](https://liberapay.com/SFTtech)                          |
 
-[GitHub SFTtech/openage]: https://github.com/SFTtech/openage/issues
-[blog.openage.dev]: https://blog.openage.dev
-[GitHub Discussions]: https://github.com/SFTtech/openage/discussions
+[GitHub SFTtech/CheetahExchange]: https://github.com/SFTtech/CheetahExchange/issues
+[blog.CheetahExchange.dev]: https://blog.CheetahExchange.dev
+[GitHub Discussions]: https://github.com/SFTtech/CheetahExchange/discussions
 
 Technical foundation
 --------------------
@@ -60,9 +60,9 @@ Goals
 * An integrated Python console and API, comparable to [blender](https://www.blender.org/)
 * AI scripting in Python, you can use [machine learning](http://scikit-learn.org/stable/)
     * here is some [additional literature](http://www.deeplearningbook.org/)
-* Re-creating [free game assets](https://github.com/SFTtech/openage-data)
+* Re-creating [free game assets](https://github.com/SFTtech/CheetahExchange-data)
 * Multiplayer (obviously)
-* Matchmaking and ranking with a [haskell masterserver](https://github.com/SFTtech/openage-masterserver)
+* Matchmaking and ranking with a [haskell masterserver](https://github.com/SFTtech/CheetahExchange-masterserver)
 * Optionally, [improvements](/doc/ideas/) over the original game
 * Awesome infrastructure such as our own [Kevin CI service](https://github.com/SFTtech/kevin)
 
@@ -71,7 +71,7 @@ But beware, for sanity reasons:
 * No network compatibility with the original game.
   You really wanna have the same problems again?
 * No binary compatibility with the original game.
-  A one-way script to convert maps/savegames/missions to openage is planned though.
+  A one-way script to convert maps/savegames/missions to CheetahExchange is planned though.
 
 
 Current State of the Project
@@ -81,17 +81,17 @@ Current State of the Project
 We're implementing the internal game simulation (how units even do anything) with simplicity and extensibility in mind, so we had to get rid of the temporary (but kind of working) previous version.
 With these changes, we can (finally) actually make use of our converted asset packs and our nyan API!
 We're working day and night to make gameplay return\*.
-If you're interested, we wrote detailed explanations on our blog: [Part 1](https://blog.openage.dev/new-gamestate-2020.html), [Part 2](https://blog.openage.dev/engine-core-modules.html), [Monthly Devlog](https://blog.openage.dev/tag/news.html).
+If you're interested, we wrote detailed explanations on our blog: [Part 1](https://blog.CheetahExchange.dev/new-gamestate-2020.html), [Part 2](https://blog.CheetahExchange.dev/engine-core-modules.html), [Monthly Devlog](https://blog.CheetahExchange.dev/tag/news.html).
 
 *\* may not actually be every day and night*
 
 |  Operating System   |                                                                                                       Build status                                                                                                        |
 | :-----------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|     Debian Sid      | [![Kevin CI status](https://cidata.sft.lol/openage/branches/master/status.svg)](/kevinfile) |
-|  Ubuntu 24.04 LTS   |           [![Ubuntu 24.04 build status](https://github.com/SFTTech/openage/actions/workflows/ubuntu-24.04.yml/badge.svg?branch=master)](https://github.com/SFTtech/openage/actions/workflows/ubuntu-24.04.yml)            |
-|        macOS        |                              [![macOS build status](https://github.com/SFTtech/openage/workflows/macOS-CI/badge.svg)](https://github.com/SFTtech/openage/actions?query=workflow%3AmacOS-CI)                               |
-| Windows Server 2019 | [![Windows Server 2019 build status](https://github.com/SFTtech/openage/actions/workflows/windows-server-2019.yml/badge.svg?branch=master)](https://github.com/SFTtech/openage/actions/workflows/windows-server-2019.yml) |
-| Windows Server 2022 | [![Windows Server 2022 build status](https://github.com/SFTtech/openage/actions/workflows/windows-server-2022.yml/badge.svg?branch=master)](https://github.com/SFTtech/openage/actions/workflows/windows-server-2022.yml) |
+|     Debian Sid      | [![Kevin CI status](https://cidata.sft.lol/CheetahExchange/branches/master/status.svg)](/kevinfile) |
+|  Ubuntu 24.04 LTS   |           [![Ubuntu 24.04 build status](https://github.com/SFTTech/CheetahExchange/actions/workflows/ubuntu-24.04.yml/badge.svg?branch=master)](https://github.com/SFTtech/CheetahExchange/actions/workflows/ubuntu-24.04.yml)            |
+|        macOS        |                              [![macOS build status](https://github.com/SFTtech/CheetahExchange/workflows/macOS-CI/badge.svg)](https://github.com/SFTtech/CheetahExchange/actions?query=workflow%3AmacOS-CI)                               |
+| Windows Server 2019 | [![Windows Server 2019 build status](https://github.com/SFTtech/CheetahExchange/actions/workflows/windows-server-2019.yml/badge.svg?branch=master)](https://github.com/SFTtech/CheetahExchange/actions/workflows/windows-server-2019.yml) |
+| Windows Server 2022 | [![Windows Server 2022 build status](https://github.com/SFTtech/CheetahExchange/actions/workflows/windows-server-2022.yml/badge.svg?branch=master)](https://github.com/SFTtech/CheetahExchange/actions/workflows/windows-server-2022.yml) |
 
 [Todo: Kevin #11]: https://github.com/SFTtech/kevin/issues/11
 
@@ -105,9 +105,9 @@ So if you "just wanna play", [you'll be disappointed](#current-state-of-the-proj
 We strongly recommend building the program from source to get the latest, greatest, and shiniest project state :)
 
 
-* For **Linux** check at [repology](https://repology.org/project/openage/versions) if your distribution has any packages available. Otherwise, you need to build from source.
+* For **Linux** check at [repology](https://repology.org/project/CheetahExchange/versions) if your distribution has any packages available. Otherwise, you need to build from source.
   We don't release `*.deb`, `*.rpm`, Flatpak, snap or AppImage packages yet.
-* For **Windows** check our [release page](https://github.com/SFTtech/openage/releases) for the latest installer.
+* For **Windows** check our [release page](https://github.com/SFTtech/CheetahExchange/releases) for the latest installer.
   Otherwise, you need to build from the source.
 
 * For **macOS** we currently don't have any packages, you need to build from source.
@@ -132,7 +132,7 @@ You can build and run the project using Docker. See [Running with docker](/doc/b
 
 * **I compiled everything. Now how do I run it?**
     * Execute `cd bin && ./run main`.
-    * [The convert script](/doc/media_convert.md) will transform original assets into openage formats, which are a lot saner and more moddable.
+    * [The convert script](/doc/media_convert.md) will transform original assets into CheetahExchange formats, which are a lot saner and more moddable.
     * Use your brain and react to the things you'll see.
 
 * **Waaaaaah! It...**
@@ -146,7 +146,7 @@ To turn them off, use `./bin/run --dont-segfault --no-errors --dont-eat-dog`.
 
 
 If this still does not help, try our [troubleshooting guide](/doc/troubleshooting.md), the [contact section](#contact)
-or the [bug tracker](https://github.com/SFTtech/openage/issues).
+or the [bug tracker](https://github.com/SFTtech/CheetahExchange/issues).
 
 Contributing
 ============
@@ -156,9 +156,9 @@ and ~~get famous~~ contribute useful features?".
 
 Fortunately for you, there is a lot to do and we are very grateful for your help.
 
-## Where do I start?
+# CheetahExchange
 
-* **Check the issues** [labelled with `good first issue`](https://github.com/SFTtech/openage/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). These are tasks that you can start right away and don't require much previous knowledge.
+* **Check the issues** [labelled with `good first issue`](https://github.com/SFTtech/CheetahExchange/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). These are tasks that you can start right away and don't require much previous knowledge.
 * **Ask us** in the [chat](https://matrix.to/#/#sfttech:matrix.org). Someone there could need
   help with something.
 * You can also **take the initiative** and fix a bug you found, create an issue for discussion or
@@ -183,7 +183,7 @@ Fortunately for you, there is a lot to do and we are very grateful for your help
 
 ## I want to help, but I'm not a programmer...
 
-Then openage might be a good reason to become one! We have many issues and tasks for beginners. You
+Then CheetahExchange might be a good reason to become one! We have many issues and tasks for beginners. You
 just have to ask and we'll find something. Alternatively, lurking is also allowed.
 
 ----
@@ -194,7 +194,7 @@ Cheers, happy hecking!
 Development Process
 -------------------
 
-What does openage development look like in practice?
+What does CheetahExchange development look like in practice?
 
 * extensive [synchronization](#contact)!
 * [doc/development.md](/doc/development.md).
@@ -215,5 +215,5 @@ License
 **GNU GPLv3** or later; see [copying.md](copying.md) and [legal/GPLv3](/legal/GPLv3).
 
 I know that probably nobody is ever gonna look at the `copying.md` file,
-but if you want to contribute code to openage, please take the time to
+but if you want to contribute code to CheetahExchange, please take the time to
 skim through it and add yourself to the authors list.
