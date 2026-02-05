@@ -156,7 +156,7 @@ and ~~get famous~~ contribute useful features?".
 
 Fortunately for you, there is a lot to do and we are very grateful for your help.
 
-# LeagueBroadcast
+# lightsocket
 
 * **Check the issues** [labelled with `good first issue`](https://github.com/SFTtech/CheetahExchange/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). These are tasks that you can start right away and don't require much previous knowledge.
 * **Ask us** in the [chat](https://matrix.to/#/#sfttech:matrix.org). Someone there could need
